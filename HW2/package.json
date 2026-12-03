@@ -1,0 +1,17 @@
+{
+  "name": "appeal-tribunal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "react": "^19",
+    "react-dom": "^19",
+    "react-router-dom": "^7",
+    "express": "^5",
+    "vite": "^6"
+  }
+}
